@@ -37,8 +37,23 @@ Different sequences will be used from short to long ones. The sequences will nee
 _Results_
 _Data analysis_
 For analyzing the results we looked at the differential expression using DEseq2. Result of this analysis gave us a table that contains log fold change, the p-value, adjusted p-value and the gene symbols which makes it easier to see which genes are different between the different treatments. These analysis were done in R-studie. 
-The First act were to calculate the results, Deseq2 handels the different false discovery rates,     
+The First act were to calculate the results, Deseq2 handels the different false discovery rates. The R codes for result calculation can be found in "DEseq_treated.R", a summery of the result can be found below. 
 
+out of 3013 with nonzero total read count
+adjusted p-value < 0.1 (threshold value)
+LFC > 0 (up)       : 1183, 39%
+LFC < 0 (down)     : 1173, 39%
+outliers [1]       : 0, 0%
+low counts [2]     : 0, 0%
+(mean count < 0)
+[1] see 'cooksCutoff' argument of ?results
+[2] see 'independentFiltering' argument of ?results
+
+Below you can find a plot that shows the significant and non-significant genes. X-axes are showing the number of normalized reads that a gene has, and y-axes shows the log fold change of this particular gene. There is a relationship between the number of normalized reads and the log fold changes, if we have a higher log fold change we can than assume that the normalized reads are lower whereas if the log fold change are low which means that the differences aren't big then we will need a higher amount of normalized reads.     
+
+The blue point on the plot are the significant genes and the gray ones are the non-significant ones based on a DEseq calculation. The points above the horizontal line are the genes that has a positive log fold change meaning that they are higher expressed, and the ones that are below the line are the genes that has a negative log fold change which means that the gene expression here are down regulated. If we look at the plots we can see point that are turned to triangles these are points that are up off of this plot. 
+
+ 
 
 
 
