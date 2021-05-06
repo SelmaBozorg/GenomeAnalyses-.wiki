@@ -34,7 +34,15 @@ Aligner --> BWA --> (paired-end reads) 30 min (1 core)
 Differential Expression --> Htseq --> 1. (paired-end reads) ~ 2-7 h (1 core) and 2. (single reads) < 10 min (1 core)
 Different sequences will be used from short to long ones. The sequences will need a lot of space therfore the analyses will be done on UPPMAX and saved there as well. All the analyses should be finished before 8/5-2021 so the analyze of the data can start. The data will be organized in GitHub, excel, LibreOffice and google Sheets will be used for different data and organizing them. It is important to give these data and files good names to make it easier to recognizing them later on.
 
-_Result_
+_Results_
+_Data analysis_
+For analyzing the results we looked at the differential expression using DEseq2. Result of this analysis gave us a table that contains log fold change, the p-value, adjusted p-value and the gene symbols which makes it easier to see which genes are different between the different treatments. These analysis were done in R-studie. 
+The First act were to calculate the results, Deseq2 handels the different false discovery rates,     
+
+
+
+
+
 
 
 
