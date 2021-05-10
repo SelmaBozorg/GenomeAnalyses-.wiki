@@ -49,16 +49,24 @@ low counts [2]     : 0, 0%
 [1] see 'cooksCutoff' argument of ?results
 [2] see 'independentFiltering' argument of ?results
 
-Below you can find a plot that shows the significant and non-significant genes. X-axes are showing the number of normalized reads that a gene has, and y-axes shows the log fold change of this particular gene. There is a relationship between the number of normalized reads and the log fold changes, if we have a higher log fold change we can than assume that the normalized reads are lower whereas if the log fold change are low which means that the differences aren't big then we will need a higher amount of normalized reads.     
+Below you can find a plot that shows the significant and non-significant genes. X-axes are showing the number of normalized reads that a gene has, and y-axes shows the log fold change of this particular gene. There is a relationship between the number of normalized reads and the log fold changes, if we have a higher log fold change we can than assume that the normalized reads are lower whereas if the log fold change are low which means that the differences aren't big then we will need a higher amount of normalized reads.      x
+The blue point on the plot are the significant genes and the gray ones are the non-significant ones based on a DEseq calculation. The points above the horizontal line are the genes that has a positive "log fold change" meaning that they are higher expressed, and the ones that are below the line are the genes that has a negative "log fold change" which means that the gene expression here are down regulated. If we look at the plots we can see point that are turned to triangles these are points that are up off of this plot. 
+In these calculations we can have false significant values and for solving that we used a function that is called "mutate" to look at the adjusted p-value that are less than 0.1 which we call false discovery rate "FDR", if the adjusted p-value is bigger than 0.1 it will not be significant for this analysis. Then it will be interesting to look at the "log fold change" in the p-values and for doing that we used ggplot:
+`ggplot(res1, aes(log2FoldChange, -log(padj))) + geom_point(aes(col=sig)) + scale_color_manual(values=c("red", "black"))`. 
+These line of code gave us a plot where we can see the significant genes in red and not significant genes in black which has been plotted with "log fold change" along x-axes and the log p-value on the y-axes. 
 
-The blue point on the plot are the significant genes and the gray ones are the non-significant ones based on a DEseq calculation. The points above the horizontal line are the genes that has a positive log fold change meaning that they are higher expressed, and the ones that are below the line are the genes that has a negative log fold change which means that the gene expression here are down regulated. If we look at the plots we can see point that are turned to triangles these are points that are up off of this plot. 
-
- 
-
-
-
-
+After lokking at all of the significant genes we moved on to look at a particular gene. The one we started with was the gene with highest "log fold change" witch we called topgene. Important to mention that we have both negative and positive "log fold change" values therefore we have to use absolute values which gave us "LBEDEJHI_01454" as our topgene meaning the gene with highest "log fold change". 
 
 
 
  
+
+
+
+
+
+
+
+ 
+
+***
