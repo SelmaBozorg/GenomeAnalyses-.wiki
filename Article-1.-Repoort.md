@@ -55,6 +55,8 @@ In these calculations we can have false significant values and for solving that 
 `ggplot(res1, aes(log2FoldChange, -log(padj))) + geom_point(aes(col=sig)) + scale_color_manual(values=c("red", "black"))`. 
 These line of code gave us a plot where we can see the significant genes in red and not significant genes in black which has been plotted with "log fold change" along x-axes and the log p-value on the y-axes. 
 
+![Figur 1](figur/genomeanalysis_sigplot.jpeg)
+
 After lokking at all of the significant genes we moved on to look at a particular gene. The one we started with was the gene with highest "log fold change" which we called topgene. Important to mention that we have both negative and positive "log fold change" values therefore we have to use absolute values which gave us "LBEDEJHI_01454" as our topgene meaning the gene with highest "log fold change". 
 
 
