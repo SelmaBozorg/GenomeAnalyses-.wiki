@@ -1,0 +1,2 @@
+Now when we have the high quality queries we can align them using BWA-MEM which is a tool(software) for mapping sequences against reference sequences. BWA have different algorithms but we used BWA-MEM because of our PacBio long reads. BWA-MEM will create indexes before aligning the reads, the alignment were done on FastQ paired-end reads, BWA-MEM will make alignments with high rate matches and will use another algorithm which is called Smith-Waterman algoritm for extending the aligned reads.
+   
