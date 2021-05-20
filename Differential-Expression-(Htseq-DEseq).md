@@ -1,0 +1,1 @@
+In this project differential expression analysis were done using DEseq. The reason to use DEseq is to identify the genes that are expressed differently. DEseq identify these differently expressed genes by looking at the number of reads that are mapped to every and each gene in the sequence. The analysis by DEseq were done in R-studio   
