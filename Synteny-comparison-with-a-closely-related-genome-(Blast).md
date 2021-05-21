@@ -1,0 +1,1 @@
+Synteny analyses were performed on the assembled sequences by using nucleotide BLAST (BLASTn), the sequences most be in Fasta format. The purpose of this analysis were to see if there are other species are related to our specie at the genetic level. 
