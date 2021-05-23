@@ -18,7 +18,8 @@ There are different methods used in this study which will be mentioned in below.
  
 ● Reads preprocessing: trimming + quality check (before and after) --> Trimmomatic used for reads preprocessing, and for checking/controlling the quality of the sequence befor and after the trimming FastQ were used. 
 
-● RNA-Seq reads alignment against the assembled genome --> BWA and SAMtools were used to align the RNA-seq reads against the assembled genome. 
+● RNA-Seq reads alignment against the assembled genome --> BWA and SAMtools were used to align the RNA-seq reads against the assembled genome.
+ 
 ● Differential expression analysis between rich medium and heat-inactivated serum
 
 conditions --> for this analyses we used Htseq and DEseq2 softwears. 
