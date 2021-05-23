@@ -20,9 +20,7 @@ There are different methods used in this study which will be mentioned in below.
 
 ● RNA-Seq reads alignment against the assembled genome --> BWA and SAMtools were used to align the RNA-seq reads against the assembled genome.
  
-● Differential expression analysis between rich medium and heat-inactivated serum
-
-conditions --> for this analyses we used Htseq and DEseq2 softwears. 
+● Differential expression analysis between rich medium and heat-inactivated serum conditions --> for this analyses we used Htseq and DEseq2 softwears. 
 
 _The project plan_
 In this project we will focus on What genes are significant for growing of the Gram-positive bacterium Enterococcus faecium which is a commensal of the human gastrointestinal tract and a frequent cause of bloodstream infections in hospitalized patients?
