@@ -27,8 +27,11 @@ _The project plan_
 In this project we will focus on What genes are significant for growing of the Gram-positive bacterium Enterococcus faecium which is a commensal of the human gastrointestinal tract and a frequent cause of bloodstream infections in hospitalized patients?
 
 The main analyses included in the original article are listed in below which will be used in this project as well.
+
 ● Genome assembly on E. faecium 
+
 ● Differential gene expression of E. faecium on human serum against rich medium using RNA-Seq data. 
+
 ● Identification of genes that contribute to survival and growth in human serum using Tn-Seq data.
 
 The RNA-Seq_BH will be quality checked using FastQ software. The reads that will be trimmed are the RNA-Seq_BH reads and the PacBio reads will be trimmed automatically by Canu. 
