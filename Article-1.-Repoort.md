@@ -72,7 +72,16 @@ These line of code gave us a plot where we can see the significant genes in red 
 
 ![Figur 2](https://github.com/SelmaBozorg/GenomeAnalyses-/blob/main/figur/genomeanalysis_sigplot.jpeg)
 
-After looking at all of the significant genes we moved on to look at a particular gene. The one we started with was the gene with highest "log fold change" which we called topgene. Important to mention that we have both negative and positive "log fold change" values therefore we have to use absolute values which gave us "LBEDEJHI_01454" as our topgene meaning the gene with highest "log fold change". However we can say that "LBEDEJHI_01454" is one of the genes that is expressed differently and there is a high possibility that this gene contribute to growth of E. faecium in human serum. 
+After looking at all of the significant genes we moved on to look at a particular gene. The one we started with was the gene with highest "log fold change" which we called topgene. Important to mention that we have both negative and positive "log fold change" values therefore we have to use absolute values which gave us "LBEDEJHI_01454" as our topgene meaning the gene with highest "log fold change". However the same analyses where done now for 8 topgenes and the results shows these 8 genes: 
+LBEDEJHI_01455 (purQ) 
+LBEDEJHI_01453 (purC) 
+LBEDEJHI_01456 (purL) 
+LBEDEJHI_01457 (purF)
+LBEDEJHI_01458 (purM) 
+LBEDEJHI_01460 (purH)
+LBEDEJHI_01461 (purD)
+LBEDEJHI_01459 (purN)  
+From these we can conclute thet these genes are expressed differently and there is a high possibility that these genes contribute to growth of E. faecium in human serum. 
 
 
 
